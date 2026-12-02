@@ -140,7 +140,7 @@ Tests cover:
 
 ## Test screenshot
 
-![Passing LiteSVM test suite](docs/test-results.png)
+![Passing LiteSVM test suite](docs/image.png)
 
 
 ## Deploy
